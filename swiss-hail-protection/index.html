@@ -178,6 +178,7 @@ p.section-sub { color: var(--text-soft); margin-bottom: 1.4rem; max-width: 46rem
 }
 .badge.neutral { background: transparent; border: 1px solid var(--border); color: var(--text-soft); }
 .badge.hacs { background: rgba(22, 163, 74, .15); color: #16a34a; }
+.badge.platinum { background: rgba(229, 228, 226, .22); border: 1px solid #b9c2cc; color: var(--text-soft); }
 .badge.gold { background: rgba(212, 175, 55, .18); border: 1px solid #d4af37; color: var(--text-soft); }
 .badge.silver { background: rgba(148, 163, 184, .18); border: 1px solid #a8b0bc; color: var(--text-soft); }
 .badge.bronze { background: rgba(205, 127, 50, .15); border: 1px solid #cd7f32; color: var(--text-soft); }
@@ -320,14 +321,14 @@ html[lang="de"] [data-l="de"], html[lang="fr"] [data-l="fr"], html[lang="it"] [d
 <h2 data-l="en" lang="en">Highlights</h2><h2 data-l="de" lang="de">Das kann die Integration</h2><h2 data-l="fr" lang="fr">Points forts</h2><h2 data-l="it" lang="it">Punti di forza</h2>
 <p data-l="de" lang="de" class="note">Diese Liste gibt es nur auf Englisch.</p><p data-l="fr" lang="fr" class="note">Cette liste n&#x27;existe qu&#x27;en anglais.</p><p data-l="it" lang="it" class="note">Questo elenco è disponibile solo in inglese.</p>
 <ul lang="en">
-<li><strong>Two sources, one alarm</strong>: the VKF hail-warning signal for a registered device or the MeteoSwiss hail radar around any location — both drive the same alarm binary sensor.</li>
-<li><strong>VKF signal</strong>: about 20 minutes of lead time, all year, polled every 120 seconds as the service requires; the status sensor tells a test alarm from a real one.</li>
-<li><strong>MeteoSwiss radar</strong>: no registration; probability of hail and expected hail size on a 1 km grid, April to September, with a radius and an alarm threshold you set.</li>
-<li><strong>Blinds up, then back</strong>: the blueprint raises the blinds on an alarm, remembers their positions and restores them after a hold time.</li>
-<li><strong>Built for the automation editor</strong>: triggers (hail alarm started, hail alarm cleared, VKF test alarm started) and conditions (hail alarm is / is not active) — no templates needed.</li>
-<li><strong>A dashboard without building one</strong>: the bundled strategy shows every entry by itself.</li>
-<li><strong>Never a stale value</strong>: all entities go unavailable while the service is unreachable or has published nothing for 20 minutes, and a repair notice tells you.</li>
-<li><strong>Set up in a minute</strong>: serial and interface id for the VKF signal, or a radius around your Home Assistant location for the radar; German, English, French and Italian; diagnostics download with serial and coordinates redacted.</li>
+<li><strong>Two sources, one alarm</strong>: the VKF hail-warning signal or the MeteoSwiss hail radar, both on the same binary sensor</li>
+<li><strong>VKF signal</strong>: about 20 minutes of lead time, all year, for a building registered with the VKF</li>
+<li><strong>MeteoSwiss radar</strong>: probability of hail and expected hail size around any location, without registration</li>
+<li><strong>Blinds up, then back</strong>: a blueprint raises the blinds, remembers their positions and restores them after a hold time</li>
+<li><strong>Made for the automation editor</strong>: triggers and conditions of its own, no templates needed</li>
+<li><strong>Test alarm told apart</strong>: the status sensor shows a VKF test alarm as such</li>
+<li><strong>Never a stale value</strong>: the entities go unavailable during an outage, and a repair notice tells you</li>
+<li><strong>A dashboard without building one</strong>: the bundled strategy shows every entry by itself</li>
 </ul>
 
 <h2 data-l="en" lang="en">How to install</h2><h2 data-l="de" lang="de">Installation</h2><h2 data-l="fr" lang="fr">Installation</h2><h2 data-l="it" lang="it">Installazione</h2>

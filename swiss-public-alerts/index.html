@@ -178,6 +178,7 @@ p.section-sub { color: var(--text-soft); margin-bottom: 1.4rem; max-width: 46rem
 }
 .badge.neutral { background: transparent; border: 1px solid var(--border); color: var(--text-soft); }
 .badge.hacs { background: rgba(22, 163, 74, .15); color: #16a34a; }
+.badge.platinum { background: rgba(229, 228, 226, .22); border: 1px solid #b9c2cc; color: var(--text-soft); }
 .badge.gold { background: rgba(212, 175, 55, .18); border: 1px solid #d4af37; color: var(--text-soft); }
 .badge.silver { background: rgba(148, 163, 184, .18); border: 1px solid #a8b0bc; color: var(--text-soft); }
 .badge.bronze { background: rgba(205, 127, 50, .15); border: 1px solid #cd7f32; color: var(--text-soft); }
@@ -320,13 +321,17 @@ html[lang="de"] [data-l="de"], html[lang="fr"] [data-l="fr"], html[lang="it"] [d
 <h2 data-l="en" lang="en">Highlights</h2><h2 data-l="de" lang="de">Das kann die Integration</h2><h2 data-l="fr" lang="fr">Points forts</h2><h2 data-l="it" lang="it">Punti di forza</h2>
 <p data-l="de" lang="de" class="note">Diese Liste gibt es nur auf Englisch.</p><p data-l="fr" lang="fr" class="note">Cette liste n&#x27;existe qu&#x27;en anglais.</p><p data-l="it" lang="it" class="note">Questo elenco è disponibile solo in inglese.</p>
 <ul lang="en">
-<li><strong>Knows whether your home is affected</strong>: your home location is tested against the official area of every alert — its polygon minus the zones the authority cut out, or its circle — not a radius guess.</li>
-<li><strong>The full official text</strong>: alert text and behaviour instructions on the sensor; test alerts and all-clear messages are filtered out.</li>
-<li><strong>Alerts on the map and in numbers</strong>: one marker per alert with a severity symbol, the number of alerts nationwide and for your home.</li>
-<li><strong>Natural hazard danger levels</strong>: optionally the levels from naturgefahren.ch for twelve processes — from wind, thunderstorm and heat wave to flood, avalanches and forest fire — with a sensor for the highest one.</li>
-<li><strong>Three dashboard cards</strong>: ticker, alert and list, filtered by canton, distance or severity, all with a visual editor — plus a dashboard strategy.</li>
-<li><strong>Built for the automation editor</strong>: triggers (alert for the home location started, cleared, alert count increased), conditions (home location is / is not affected) and a notification blueprint — no templates needed.</li>
-<li><strong>Set up in a minute</strong>: pick the sources, the language and the minimum severity; German, English, French and Italian; diagnostics download with your coordinates redacted.</li>
+<li><strong>Knows whether your home is affected</strong>: your home location is tested against the official area of every alert, not a radius guess</li>
+<li><strong>Every single alert counts</strong>: a second alert, an escalation from information to alarm and the official all-clear each arrive as an event of their own, with the full text</li>
+<li><strong>More than home</strong>: work, a holiday home or your parents&#x27; place, any zone gets its own sensor and its own events</li>
+<li><strong>Wherever you are</strong>: choose a person, and the alerts follow the position of their phone</li>
+<li><strong>Nearby too, if you like</strong>: set a distance, and alerts that end a few kilometres from you are reported as well</li>
+<li><strong>The full official text</strong>: alert text and behaviour instructions on the sensor, test alerts filtered out</li>
+<li><strong>Natural hazard danger levels</strong>: optionally the levels from naturgefahren.ch for twelve processes, with a sensor for the highest one</li>
+<li><strong>Alerts on the map and in numbers</strong>: one marker per alert with a severity symbol, the number of alerts nationwide and for your home</li>
+<li><strong>Three dashboard cards</strong>: ticker, alert and list, filtered by canton, distance or severity, plus a dashboard strategy</li>
+<li><strong>Hazard maps for cards</strong>: the danger level of every region for forest fire, flood and drought</li>
+<li><strong>For automations</strong>: four triggers, two conditions and ready-made notification blueprints, no templates needed</li>
 </ul>
 
 <h2 data-l="en" lang="en">How to install</h2><h2 data-l="de" lang="de">Installation</h2><h2 data-l="fr" lang="fr">Installation</h2><h2 data-l="it" lang="it">Installazione</h2>

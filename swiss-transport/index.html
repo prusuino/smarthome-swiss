@@ -178,6 +178,7 @@ p.section-sub { color: var(--text-soft); margin-bottom: 1.4rem; max-width: 46rem
 }
 .badge.neutral { background: transparent; border: 1px solid var(--border); color: var(--text-soft); }
 .badge.hacs { background: rgba(22, 163, 74, .15); color: #16a34a; }
+.badge.platinum { background: rgba(229, 228, 226, .22); border: 1px solid #b9c2cc; color: var(--text-soft); }
 .badge.gold { background: rgba(212, 175, 55, .18); border: 1px solid #d4af37; color: var(--text-soft); }
 .badge.silver { background: rgba(148, 163, 184, .18); border: 1px solid #a8b0bc; color: var(--text-soft); }
 .badge.bronze { background: rgba(205, 127, 50, .15); border: 1px solid #cd7f32; color: var(--text-soft); }
@@ -320,16 +321,14 @@ html[lang="de"] [data-l="de"], html[lang="fr"] [data-l="fr"], html[lang="it"] [d
 <h2 data-l="en" lang="en">Highlights</h2><h2 data-l="de" lang="de">Das kann die Integration</h2><h2 data-l="fr" lang="fr">Points forts</h2><h2 data-l="it" lang="it">Punti di forza</h2>
 <p data-l="de" lang="de" class="note">Diese Liste gibt es nur auf Englisch.</p><p data-l="fr" lang="fr" class="note">Cette liste n&#x27;existe qu&#x27;en anglais.</p><p data-l="it" lang="it" class="note">Questo elenco è disponibile solo in inglese.</p>
 <ul lang="en">
-<li><strong>Any stop in Switzerland</strong>: departure boards for train, tram, bus, ship and cableway, and saved connections from A to B — from transport.opendata.ch, no account needed.</li>
-<li><strong>Four dashboard cards</strong>: a board card that recognizes the sensor type, a departure board laid out like a station display, a connection card and a controls card — two looks, the real operator colours of bus and tram lines, all with a visual editor.</li>
-<li><strong>Browse the timetable</strong>: switch every board from live to any date and time, or to an arrivals board.</li>
-<li><strong>Delays, cancellations and occupancy without an account</strong>: a cancelled train stays on the board, struck through and marked. With a free opentransportdata.swiss token on top: delays to the second, platform changes and disruption messages.</li>
-<li><strong>One side of the street</strong>: at a tram or bus stop, limit a board to the lines and directions you actually take (with a real-time token).</li>
-<li><strong>Built for the automation editor</strong>: triggers and conditions for a delayed next departure and a reported disruption, and a blueprint that reminds you before the next departure — no templates needed.</li>
-<li><strong>Two actions for everything else</strong>: <code>swiss_transport.get_departures</code> and <code>swiss_transport.get_connections</code> answer for any stop, configured or not — made for scripts and Assist.</li>
-<li><strong>A dashboard without building one</strong>: the bundled strategy lays out your boards and connections by itself.</li>
-<li><strong>Polls sparingly</strong>: boards about every 90 seconds, connections every 5 minutes, to go easy on the free API.</li>
-<li><strong>Set up in a minute</strong>: type part of a station name and pick the stop; German, English, French and Italian; diagnostics download with coordinates and token redacted.</li>
+<li><strong>A station display at home</strong>: departure boards laid out like the ones at the station, with the real operator colours of bus and tram lines</li>
+<li><strong>Any stop in Switzerland</strong>: train, tram, bus, ship and cableway, and saved connections from A to B, no account needed</li>
+<li><strong>Delays, cancellations and occupancy</strong>: on the board without an account; a cancelled train stays, struck through and marked</li>
+<li><strong>Real-time token on top</strong>: delays to the second, platform changes and disruption messages with a free token</li>
+<li><strong>One side of the street</strong>: at a tram or bus stop, a board of only the lines and directions you take</li>
+<li><strong>Browse the timetable</strong>: every board switches from live to any date and time, or to an arrivals board</li>
+<li><strong>For automations</strong>: four triggers, two conditions, two blueprints and two actions, no templates needed</li>
+<li><strong>A dashboard without building one</strong>: the bundled strategy lays out your boards and connections by itself</li>
 </ul>
 
 <h2 data-l="en" lang="en">How to install</h2><h2 data-l="de" lang="de">Installation</h2><h2 data-l="fr" lang="fr">Installation</h2><h2 data-l="it" lang="it">Installazione</h2>

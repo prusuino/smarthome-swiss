@@ -178,6 +178,7 @@ p.section-sub { color: var(--text-soft); margin-bottom: 1.4rem; max-width: 46rem
 }
 .badge.neutral { background: transparent; border: 1px solid var(--border); color: var(--text-soft); }
 .badge.hacs { background: rgba(22, 163, 74, .15); color: #16a34a; }
+.badge.platinum { background: rgba(229, 228, 226, .22); border: 1px solid #b9c2cc; color: var(--text-soft); }
 .badge.gold { background: rgba(212, 175, 55, .18); border: 1px solid #d4af37; color: var(--text-soft); }
 .badge.silver { background: rgba(148, 163, 184, .18); border: 1px solid #a8b0bc; color: var(--text-soft); }
 .badge.bronze { background: rgba(205, 127, 50, .15); border: 1px solid #cd7f32; color: var(--text-soft); }
@@ -320,13 +321,13 @@ html[lang="de"] [data-l="de"], html[lang="fr"] [data-l="fr"], html[lang="it"] [d
 <h2 data-l="en" lang="en">Highlights</h2><h2 data-l="de" lang="de">Das kann die Integration</h2><h2 data-l="fr" lang="fr">Points forts</h2><h2 data-l="it" lang="it">Punti di forza</h2>
 <p data-l="de" lang="de" class="note">Diese Liste gibt es nur auf Englisch.</p><p data-l="fr" lang="fr" class="note">Cette liste n&#x27;existe qu&#x27;en anglais.</p><p data-l="it" lang="it" class="note">Questo elenco è disponibile solo in inglese.</p>
 <ul lang="en">
-<li><strong>Around 45 sharing systems in one place</strong>: bikes, e-bikes, cargo bikes, e-scooters, mopeds and cars from sharedmobility.ch, the official API of the SFOE — no account or key.</li>
-<li><strong>What is around me</strong>: an area gives the number of available vehicles per type and the distance to the nearest one; optionally the 50 nearest vehicles as map markers.</li>
-<li><strong>Or one station</strong>: a favorite station of a station-based system as its own entry.</li>
-<li><strong>Built for the automation editor</strong>: triggers (vehicle count crossed a threshold, nearest vehicle crossed a distance) and conditions (vehicles are available, nearest vehicle is within) — no templates needed.</li>
-<li><strong>A dashboard without building one</strong>: the bundled strategy brings Map, Areas and Stations views.</li>
-<li><strong>Light on the public API</strong>: polled every 2 minutes by default; sensors go unavailable instead of showing stale data, and a repair notice tells you when the source stays silent.</li>
-<li><strong>Set up in a minute</strong>: place a circle on the map and tick the vehicle types; German, English, French and Italian, with entity ids that are English in every language; diagnostics download with your coordinates redacted.</li>
+<li><strong>Around 45 sharing systems in one place</strong>: bikes, e-bikes, cargo bikes, e-scooters, mopeds and cars from sharedmobility.ch</li>
+<li><strong>Area</strong>: the available vehicles per type within a radius, and the distance to the nearest one</li>
+<li><strong>Station</strong>: a favorite station of a station-based system with its vehicle count</li>
+<li><strong>Map markers</strong>: optionally the 50 nearest vehicles on any Map card</li>
+<li><strong>Triggers and conditions</strong>: vehicle count crossed a threshold, nearest vehicle within a distance</li>
+<li><strong>Dashboard strategy</strong>: Map, Areas and Stations views without building a card</li>
+<li><strong>Light on the public API</strong>: polled every 2 minutes by default, adjustable from 1 to 10 minutes</li>
 </ul>
 
 <h2 data-l="en" lang="en">How to install</h2><h2 data-l="de" lang="de">Installation</h2><h2 data-l="fr" lang="fr">Installation</h2><h2 data-l="it" lang="it">Installazione</h2>
